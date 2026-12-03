@@ -1,2 +1,2 @@
-# AWCC-KDR-Weekly-Activity-Report
+# AWCC-KDR Weekly Activity Report
 KDR-Region Weekly Reports
